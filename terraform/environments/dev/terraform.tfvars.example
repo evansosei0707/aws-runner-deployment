@@ -1,0 +1,40 @@
+# Example Terraform Variables Configuration
+# Copy this file to terraform.tfvars and update with your values
+
+# AWS Configuration
+aws_region  = "us-east-1"
+environment = "dev"
+
+# Domain Configuration
+domain_name            = "my-projects-aws.site"
+backend_custom_domain  = "api.my-projects-aws.site"
+frontend_custom_domain = "my-projects-aws.site"
+
+# Docker Image URIs
+# IMPORTANT: Update these after pushing images to ECR
+# Format: <account-id>.dkr.ecr.<region>.amazonaws.com/<repository-name>:tag
+backend_image_uri  = "REPLACE_WITH_BACKEND_ECR_URI:latest"
+frontend_image_uri = "REPLACE_WITH_FRONTEND_ECR_URI:latest"
+
+# Backend Environment Variables
+backend_env_vars = {
+  SECRET_KEY   = "change-this-to-a-secure-random-key-in-production"
+  DATABASE_URL = "sqlite:///./sql_app.db"
+}
+
+# Frontend Environment Variables
+# The API URL should point to the backend custom domain
+frontend_env_vars = {
+  VITE_API_BASE_URL = "https://api.my-projects-aws.site"
+}
+
+# Auto-scaling Configuration (optional - defaults are set in variables.tf)
+# backend_min_instances    = 1
+# backend_max_instances    = 3
+# backend_max_concurrency  = 100
+# frontend_min_instances   = 1
+# frontend_max_instances   = 3
+# frontend_max_concurrency = 100
+
+# Auto Deployments (optional - set to true to enable automatic deployments on ECR push)
+# auto_deployments_enabled = false

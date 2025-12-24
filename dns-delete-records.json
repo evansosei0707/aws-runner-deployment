@@ -1,0 +1,82 @@
+{
+  "Changes": [
+    {
+      "Action": "DELETE",
+      "ResourceRecordSet": {
+        "Name": "_b36bedbeb65b5079e2bf82c5d07696bd.my-projects-aws.site.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_95f34066fb7b266f7bbd9c44c6628b4e.jkddzztszm.acm-validations.aws."
+          }
+        ]
+      }
+    },
+    {
+      "Action": "DELETE",
+      "ResourceRecordSet": {
+        "Name": "_3eac14afad6316d44be8c27e5481d6c7.2a57j78hsrstljvqlux8inqlkmoufug.my-projects-aws.site.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_ff9b90033e8e7445fddb8fb0ee832c62.jkddzztszm.acm-validations.aws."
+          }
+        ]
+      }
+    },
+    {
+      "Action": "DELETE",
+      "ResourceRecordSet": {
+        "Name": "_466acbd8804276fc5384aa528db7363c.www.my-projects-aws.site.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_d2ee0534afc6acad0f06b948491a3880.jkddzztszm.acm-validations.aws."
+          }
+        ]
+      }
+    },
+    {
+      "Action": "DELETE",
+      "ResourceRecordSet": {
+        "Name": "_c6c276a4129f010ba02aa78f2e5f5604.api.my-projects-aws.site.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_8af63d658a089fb0b21234dbd8af608e.jkddzztszm.acm-validations.aws."
+          }
+        ]
+      }
+    },
+    {
+      "Action": "DELETE",
+      "ResourceRecordSet": {
+        "Name": "_826b2f8abdc8ddf0151a51952c9beaa8.2a57j78hsrstljvqlux8inqlkmoufug.api.my-projects-aws.site.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_bb0a8fe21014145c28fe042178fe0f73.jkddzztszm.acm-validations.aws."
+          }
+        ]
+      }
+    },
+    {
+      "Action": "DELETE",
+      "ResourceRecordSet": {
+        "Name": "_89f0cff75b254230b67098d2bb9d5e94.www.api.my-projects-aws.site.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_afae3559e46445778f3eabc59c3389c3.jkddzztszm.acm-validations.aws."
+          }
+        ]
+      }
+    }
+  ]
+}
